@@ -1,9 +1,10 @@
 # The one robots.txt of the whole origin: crawlers read only this file, never
 # the ones under /sy-subtitles/ or /sy-help/.
 #
-# Nothing here is meant for search engines. The exception is the tutorials'
-# share pages: Telegram and WhatsApp fetch them to draw a link preview, and
-# WhatsApp obeys this file.
+# Nothing here is meant for search engines. The exceptions are the share
+# pages — the tutorials' and the subtitled videos': Telegram and WhatsApp
+# fetch them to draw a link preview, and WhatsApp obeys this file.
 User-agent: *
 Allow: /sy-help/s/
+Allow: /sy-subtitles/s/
 Disallow: /
