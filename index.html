@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- The bare origin is a short address for the portal, not a second copy of
+     it: the app stays at /sy-subtitles/, where its repo, sign-in callback,
+     service-worker scope and script-src pin are all derived from the path.
+     The query and fragment ride along, so a #/ route or ?branch= typed at the
+     root opens the same place. The script is pinned by hash so this page,
+     which shares the portal's origin, can run nothing else. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-LSINbsU+wZq/WViBNKTF0rolQcIeXpKwWftUO+Dcd3s='; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<title>SY Subtitles</title>
+<script>location.replace('/sy-subtitles/' + location.search + location.hash);</script>
+</head>
+<body>
+<p><a href="/sy-subtitles/">SY Subtitles</a></p>
+</body>
+</html>
