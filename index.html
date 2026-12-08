@@ -12,6 +12,21 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-LSINbsU+wZq/WViBNKTF0rolQcIeXpKwWftUO+Dcd3s='; base-uri 'none'; form-action 'none'">
 <meta name="color-scheme" content="light dark">
 <title>SY Subtitles</title>
+<!-- The card a messenger draws for the bare address: its crawler runs no
+     JavaScript, so it stays on this page and reads these. The image is a copy
+     of the portal's icon kept here, because robots.txt opens only this page
+     and that file, never the portal's own path. noindex: a card, not a
+     search result. -->
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SY Subtitles">
+<meta property="og:title" content="SY Subtitles">
+<meta property="og:description" content="Українські субтитри до лекцій Шрі Матаджі">
+<meta property="og:url" content="https://sy-tools.github.io/">
+<meta property="og:image" content="https://sy-tools.github.io/icon.png">
+<meta property="og:image:width" content="180">
+<meta property="og:image:height" content="180">
+<meta name="twitter:card" content="summary">
 <script>location.replace('/sy-subtitles/' + location.search + location.hash);</script>
 </head>
 <body>
