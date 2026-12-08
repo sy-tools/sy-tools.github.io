@@ -3,8 +3,12 @@
 #
 # Nothing here is meant for search engines. The exceptions are the share
 # pages — the tutorials' and the subtitled videos': Telegram and WhatsApp
-# fetch them to draw a link preview, and WhatsApp obeys this file.
+# fetch them to draw a link preview, and WhatsApp obeys this file. The bare
+# address is open for the same reason, to its page and its card's image
+# exactly ($): the portal's own path stays closed.
 User-agent: *
+Allow: /$
+Allow: /icon.png$
 Allow: /sy-help/s/
 Allow: /sy-subtitles/s/
 Disallow: /
